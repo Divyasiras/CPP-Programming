@@ -8,7 +8,7 @@ class Base
 
         void fun()
         {
-            cout<<"Inside Base fun\n";
+            cout<<"Inside Base fun\n"; 
         }
 };
 
